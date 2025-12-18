@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Mi Web de Juegos PSP</title>
+    <style>
+        body, html, #game { width: 100%; height: 100%; margin: 0; padding: 0; overflow: hidden; background-color: #000; }
+    </style>
+</head>
+<body>
+    <div id="game"></div>
+
+    <script>
+        // CONFIGURACIÓN DEL EMULADOR
+        EJS_player = '#game';
+        EJS_core = 'psp'; // Indica que use el motor de PPSSPP
+        EJS_pathtodata = 'data/'; // Ruta a la carpeta 'data' que descargaste
+        
+        // AQUÍ VA EL LINK DE TU JUEGO (ISO)
+        // Por ahora te pongo uno de prueba (un juego gratuito/homebrew)
+        EJS_gameUrl = 'https://raw.githubusercontent.com/hrydgard/ppsspp-lang/master/final_check.iso'; 
+    </script>
+    
+    <script src="data/loader.js"></script>
+</body>
+</html>
